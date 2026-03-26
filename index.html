@@ -1,0 +1,101 @@
+    <!DOCTYPE html>
+    <html lang="vi">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Quản Lý Ca Sĩ Nổi Tiếng</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+        <div class="container">
+            <h1 class="page-title">Quản Lý Ca Sĩ Nổi Tiếng</h1>
+
+            <div class="form-section">
+                <h2>Thêm Ca Sĩ Mới</h2>
+                
+                <div class="form-group">
+                    <label>Tên ca sĩ</label>
+                    <input type="text" id="singer-name">
+                </div>
+
+                <div class="form-group">
+                    <label>Ngày sinh (YYYY-MM-DD)</label>
+                    <input type="date" id="singer-dob">
+                </div>
+
+                <div class="form-group">
+                    <label>Quốc tịch</label>
+                    <select id="singer-nationality">
+                        <option value="">-- Chọn quốc tịch --</option>
+                        <option value="vn">Việt Nam</option>
+                        <option value="kr">Hàn Quốc</option>
+                        <option value="us">Mỹ</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Số lượt theo dõi (Follower)</label>
+                    <input type="number" id="singer-follower">
+                </div>
+
+                <div class="form-group">
+                    <label>Thể loại âm nhạc chính</label>
+                    <select id="singer-genre">
+                        <option value="">-- Chọn thể loại --</option>
+                        <option value="vpop">V-Pop</option>
+                        <option value="kpop">K-Pop</option>
+                        <option value="pop">Pop</option>
+                    </select>
+                </div>
+                
+                <button class="btn-update" style=" display: none">Lưu thay đổi</button>
+                <button class="btn-delete" style="display: none;">Xóa</button>
+                <button class="btn-add">Thêm ca sĩ</button>
+            </div>
+
+            <hr class="divider">
+
+            <div class="table-section">
+                
+                <div class="toolbar">
+                    <input type="text" class="search-input" placeholder="Tìm kiếm theo tên ca sĩ...">
+                    <select class="sort-select">
+                        <option>Sắp xếp mặc định</option>
+                        <option value="down-word">Tên A - Z</option>
+                        <option value="up-word">Tên Z - A</option>
+                        <option value="up-follow">Follower tăng dần</option>
+                        <option value="donw-follow">Follower giảm dần</option>
+                        <option value="nationA-Z"></option>
+                    </select>
+                    <button class="btn-reset">Reset</button>
+                </div>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>STT</th>
+                            <th>Tên ca sĩ</th>
+                            <th>Ngày sinh</th>
+                            <th>Quốc tịch</th>
+                            <th>Follower</th>
+                            <th>Thể loại</th>
+                            <th>Hành động</th>
+                        </tr>
+                    </thead>
+                    <tbody class="content">
+                        <tr>
+                            <td colspan="7" class="empty-message">Chưa có ca sĩ nào trong danh sách</td>
+                        </tr>
+                            
+                    </tbody>    
+                </table>
+
+                <div class="pagination">
+                    <button class="page-btn active">1</button>
+                </div>
+            </div>
+        </div>
+    <script src="./script.js"></script>
+    </body>
+    </html>
